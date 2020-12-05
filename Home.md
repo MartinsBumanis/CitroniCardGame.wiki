@@ -2,6 +2,7 @@ Welcome to the CitroniCardGame wiki!
 
 Current TODO:
 
+* Option to add more card stacks to game or the DITF stack
 
 * Make a voluntary take stack button.
 
